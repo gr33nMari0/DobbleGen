@@ -15,6 +15,6 @@ My goal is to create an online game website for Dobble. To do this, I want to wr
 
 ### Discussions and Approaches
 
-[**Initial Mental Model (Pete + ChatGPT)**](/Documentation/Initial%20Mental%20Model%20(Pete%20+%20ChatGPT)%2026f8ebbf05f980a39de6d3a02ffc2152.md)
+[Initial Mental Model (Pete + ChatGPT)](/Documentation/Initial%20Mental%20Model%20(Pete%20+%20ChatGPT)%2026f8ebbf05f980a39de6d3a02ffc2152.md)
 
 [Finite Projective Planes (With Lekh Bahtia)](/Documentation/Finite%20Projective%20Planes%20(With%20Lekh%20Bahtia)%2026f8ebbf05f980e3942bc4586e5d7b6d.md)

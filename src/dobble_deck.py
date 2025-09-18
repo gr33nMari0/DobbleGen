@@ -1,6 +1,6 @@
 # dobble_deck: the original symbol list for the dobble game
 
-items = [
+symbols = [
     "Anchor", "Apple", "Baby bottle", "Bomb", "Cactus", "Candle", "Taxi/car",
     "Carrot", "Chess Piece/Knight", "Clock", "Clown", "Flower", "Dinosaur",
     "Dolphin", "Dragon", "Exclamation mark", "Eye", "Fire", "Clover",
@@ -13,12 +13,21 @@ items = [
     "Water drip", "Dog", "Yin and Yang", "Zebra", "Question mark", "Cheese"
 ]
 
-items.sort()
+symbols.sort()
 
-print(items)
+print(symbols)
 
-items_dict = {i + 1: name for i, name in enumerate(items)}
-items_reverse = {name: i + 1 for i, name in enumerate(items)}
+symbols_dict = {i + 1: name for i, name in enumerate(symbols)}
+symbols_reverse = {name: i + 1 for i, name in enumerate(symbols)}
 
-print(f"Count: {len(items)}")
+print(f"Count: {len(symbols)}")
 
+print(symbols_dict)
+
+print(symbols_reverse)
+
+
+
+# Want to create a deck of cards (set) where each card is a set of eight symbols.
+deck = set()
+card = set()
